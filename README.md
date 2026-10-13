@@ -1,18 +1,27 @@
-# Sevenlake Roadmap
+# Sevenlake Business Application Platform — Roadmap
 
-This repository is the public planning and feedback area for Sevenlake — an open-source, metadata-driven platform for adaptable business software.
+This is the official planning and feedback repository for Sevenlake,
+a metadata-driven business application platform.
 
-Sevenlake is currently in early development.
+## Status — October 2026
 
-## Roadmap
+- Available in the trial environment: Business Foundation and CRM.
+- In development: additional business modules and platform capabilities.
+- Preparing for publication: open-source runtime and selected modules.
 
-View the current development phases and planned capabilities on the [Sevenlake Roadmap](https://sevenlake.com/roadmap).
+Designer Studio will remain proprietary and hosted by Sevenlake.
+Developers can also edit metadata files directly.
+
+## Development roadmap
+
+See the [Sevenlake roadmap](https://sevenlake.com/roadmap)
+for development phases and planned capabilities.
 
 ## Ideas and feature requests
 
-Developers and partners are invited to suggest capabilities, integrations and improvements through [GitHub Issues](https://github.com/sevenlake/roadmap/issues).
-
-Before creating a new issue, please check whether a similar suggestion already exists.
+Partners and developers can suggest improvements and integrations through
+[GitHub Issues](https://github.com/sevenlake/roadmap/issues).
+Please check existing issues before adding a suggestion.
 
 ## Links
 
